@@ -1,0 +1,11 @@
+# Compiled binaries
+01-basic-socket
+02-echo-server
+03-multiple-clients
+
+# Object files
+*.o
+
+# Output files
+a.out
+*.out
